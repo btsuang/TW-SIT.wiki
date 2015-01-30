@@ -2,6 +2,9 @@
 
 [original ice model nc output drawn by opengrads](https://drive.google.com/open?id=0B8LGYOgB1mgFQWJRcWVKS0pzY0kyTGY3T0U2dHpmY3oxMElz&authuser=0)
 
+![originan](https://drive.google.com/open?id=0B8LGYOgB1mgFQWJRcWVKS0pzY0kyTGY3T0U2dHpmY3oxMElz&authuser=0)
+
+
 Q:
 
 Enclosed is the model output from ice model. It can be seen that parts of Korean and Taiwan are in ocean grids.

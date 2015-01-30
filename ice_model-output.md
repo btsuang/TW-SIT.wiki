@@ -1,4 +1,8 @@
-![Salinity plot using original ice model nc output drawn by opengrads ](https://drive.google.com/open?id=0B8LGYOgB1mgFQWJRcWVKS0pzY0kyTGY3T0U2dHpmY3oxMElz&authuser=0)Q:
+![Salinity plot using original ice model nc output drawn by opengrads ](https://drive.google.com/open?id=0B8LGYOgB1mgFQWJRcWVKS0pzY0kyTGY3T0U2dHpmY3oxMElz&authuser=0)
+
+[original ice model nc output drawn by opengrads](https://drive.google.com/open?id=0B8LGYOgB1mgFQWJRcWVKS0pzY0kyTGY3T0U2dHpmY3oxMElz&authuser=0)
+
+Q:
 
 Enclosed is the model output from ice model. It can be seen that parts of Korean and Taiwan are in ocean grids.
 Do you know why. I try several output routines from amip_ice and slab_ocean. The results are the same. Do you have any idea to solve it?
